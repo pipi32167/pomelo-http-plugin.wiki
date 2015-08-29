@@ -2,7 +2,7 @@ Welcome to the pomelo-http-plugin wiki!
 
 ### How to add filter
 
-CAUSTION: You should not call res.end() or res.send() or any other similar methods which ending the http flow if use afterFilter.
+CAUTION: You should not call res.end() or res.send() or any other similar methods which ending the http flow if use afterFilter.
 
 ```
 //log.js
