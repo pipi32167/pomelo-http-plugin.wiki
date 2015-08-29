@@ -10,7 +10,7 @@ module.exports = function() {
 	return new LogFilter();
 }
 
-var LogFilter = function(plugin) {
+var LogFilter = function() {
 }
 
 LogFilter.prototype.before = function(req, res, next) {
