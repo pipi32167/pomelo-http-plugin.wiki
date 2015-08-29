@@ -25,6 +25,7 @@ LogFilter.prototype.after = function(req, res, next) {
 
 //app.js
 httpPlugin.filter(require('/path/to/log.js')());
+//add the ending after filter
 httpPlugin.afterFilter(function(req, res) {
 	res.send(res.get('resp'));
 });
