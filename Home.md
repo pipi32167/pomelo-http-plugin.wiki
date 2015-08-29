@@ -1,3 +1,10 @@
+Welcome to the pomelo-http-plugin wiki!
+
+###How to add filter
+
+CAUTION: You should not call res.end() or res.send() or any other similar methods which ending the http flow if use afterFilter.
+
+```
 //log.js
 module.exports = function() {
 	return new LogFilter();
@@ -28,3 +35,4 @@ httpPlugin.filter(require('/path/to/log.js')());
 httpPlugin.afterFilter(function(req, res) {
 	res.send(res.get('resp'));
 });
+```
